@@ -3,7 +3,7 @@
     <title><![CDATA[RagFlow Release [GH][RSS+]]]></title>
     <link>https://github.com/infiniflow/ragflow/releases.atom</link>
     <image>
-      <url>https://fastly.picsum.photos/id/374/800/800.jpg?hmac=4ebUOhgUlQIgX-gRCTIvKADa-A6twaoGxNLjyGUT8XI</url>
+      <url>https://fastly.picsum.photos/id/222/800/800.jpg?hmac=ZU1gnEWjR942MGN7Y09PqBDwBh0ExmZfvRPSLSu4wgs</url>
       <title>RagFlow Release [GH][RSS+]</title>
       <link>https://github.com/infiniflow/ragflow/releases.atom</link>
     </image>
@@ -28,21 +28,77 @@
     <itunes:owner>
       <itunes:name><![CDATA[RagFlow Release [GH][RSS+]]]></itunes:name>
     </itunes:owner>
-    <itunes:image href="https://fastly.picsum.photos/id/374/800/800.jpg?hmac=4ebUOhgUlQIgX-gRCTIvKADa-A6twaoGxNLjyGUT8XI"/>
+    <itunes:image href="https://fastly.picsum.photos/id/222/800/800.jpg?hmac=ZU1gnEWjR942MGN7Y09PqBDwBh0ExmZfvRPSLSu4wgs"/>
 <item>
-    <title><![CDATA[Nightly 版本於2026年12月2日由 270c86f 建立]]></title>
+    <title><![CDATA[Nightly版本由 d4bbf36 建立，時間為2026年12月3日]]></title>
     <link>https://github.com/infiniflow/ragflow/releases/tag/nightly</link>
-    <itunes:title><![CDATA[Nightly 版本於2026年12月2日由 270c86f 建立]]></itunes:title>
+    <itunes:title><![CDATA[Nightly版本由 d4bbf36 建立，時間為2026年12月3日]]></itunes:title>
     <itunes:author><![CDATA[yuzhichang]]></itunes:author>
     <itunes:summary>
-      <![CDATA[<p>Release nightly created from <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/infiniflow/ragflow/commit/270c86f5701fe1952b2d9acabaa710c44943b77b/hovercard" href="https://github.com/infiniflow/ragflow/commit/270c86f5701fe1952b2d9acabaa710c44943b77b"><tt>270c86f</tt></a> at 2026-12-02 13:14:38+00:00</p>]]>
+      <![CDATA[<p>Release nightly created from <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/infiniflow/ragflow/commit/d4bbf36adbf875bba15e83deb66a84d37bcbfc3f/hovercard" href="https://github.com/infiniflow/ragflow/commit/d4bbf36adbf875bba15e83deb66a84d37bcbfc3f"><tt>d4bbf36</tt></a> at 2026-12-03 13:15:07+00:00</p>]]>
     </itunes:summary>
     <description>
-      <![CDATA[<p>Release nightly created from <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/infiniflow/ragflow/commit/270c86f5701fe1952b2d9acabaa710c44943b77b/hovercard" href="https://github.com/infiniflow/ragflow/commit/270c86f5701fe1952b2d9acabaa710c44943b77b"><tt>270c86f</tt></a> at 2026-12-02 13:14:38+00:00</p>]]>
+      <![CDATA[<p>Release nightly created from <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/infiniflow/ragflow/commit/d4bbf36adbf875bba15e83deb66a84d37bcbfc3f/hovercard" href="https://github.com/infiniflow/ragflow/commit/d4bbf36adbf875bba15e83deb66a84d37bcbfc3f"><tt>d4bbf36</tt></a> at 2026-12-03 13:15:07+00:00</p>]]>
     </description>
-    <content:encoded><![CDATA[<p>Release nightly created from <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/infiniflow/ragflow/commit/270c86f5701fe1952b2d9acabaa710c44943b77b/hovercard" href="https://github.com/infiniflow/ragflow/commit/270c86f5701fe1952b2d9acabaa710c44943b77b"><tt>270c86f</tt></a> at 2026-12-02 13:14:38+00:00</p>]]></content:encoded>
+    <content:encoded><![CDATA[<p>Release nightly created from <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/infiniflow/ragflow/commit/d4bbf36adbf875bba15e83deb66a84d37bcbfc3f/hovercard" href="https://github.com/infiniflow/ragflow/commit/d4bbf36adbf875bba15e83deb66a84d37bcbfc3f"><tt>d4bbf36</tt></a> at 2026-12-03 13:15:07+00:00</p>]]></content:encoded>
     
-    <pubDate>2026-12-02T13:14:42.000Z</pubDate>
+    <pubDate>2026-12-03T13:15:12.000Z</pubDate>
+  </item><item>
+    <title><![CDATA[BulkOperateBar 移至頁面底部]]></title>
+    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261203</link>
+    <itunes:title><![CDATA[BulkOperateBar 移至頁面底部]]></itunes:title>
+    <itunes:author><![CDATA[cike8899]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<p>Feat: Move BulkOperateBar to the bottom of the page (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6743917895" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23084" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23084/hovercard" href="https://github.com/infiniflow/ragflow/pull/23084">#23084</a>)</p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<p>Feat: Move BulkOperateBar to the bottom of the page (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6743917895" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23084" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23084/hovercard" href="https://github.com/infiniflow/ragflow/pull/23084">#23084</a>)</p>]]>
+    </description>
+    <content:encoded><![CDATA[<p>Feat: Move BulkOperateBar to the bottom of the page (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6743917895" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23084" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23084/hovercard" href="https://github.com/infiniflow/ragflow/pull/23084">#23084</a>)</p>]]></content:encoded>
+    
+    <pubDate>2026-12-03T02:36:25.000Z</pubDate>
+  </item><item>
+    <title><![CDATA[Claude CLI修復命令行輸出問題]]></title>
+    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261203-4</link>
+    <itunes:title><![CDATA[Claude CLI修復命令行輸出問題]]></itunes:title>
+    <itunes:author><![CDATA[JinHai-CN]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<p>Signed-off-by: Jin Hai <a href="mailto:haijin.chn@gmail.com">haijin.chn@gmail.com</a></p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<p>Signed-off-by: Jin Hai <a href="mailto:haijin.chn@gmail.com">haijin.chn@gmail.com</a></p>]]>
+    </description>
+    <content:encoded><![CDATA[<p>Signed-off-by: Jin Hai <a href="mailto:haijin.chn@gmail.com">haijin.chn@gmail.com</a></p>]]></content:encoded>
+    
+    <pubDate>2026-12-03T09:59:46.000Z</pubDate>
+  </item><item>
+    <title><![CDATA[聊天介面新增最大寬度限制]]></title>
+    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261203-3</link>
+    <itunes:title><![CDATA[聊天介面新增最大寬度限制]]></itunes:title>
+    <itunes:author><![CDATA[cike8899]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<p>Feat: Set a maximum width for the chat (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6761477929" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23103" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23103/hovercard" href="https://github.com/infiniflow/ragflow/pull/23103">#23103</a>)</p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<p>Feat: Set a maximum width for the chat (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6761477929" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23103" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23103/hovercard" href="https://github.com/infiniflow/ragflow/pull/23103">#23103</a>)</p>]]>
+    </description>
+    <content:encoded><![CDATA[<p>Feat: Set a maximum width for the chat (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6761477929" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23103" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23103/hovercard" href="https://github.com/infiniflow/ragflow/pull/23103">#23103</a>)</p>]]></content:encoded>
+    
+    <pubDate>2026-12-03T06:32:00.000Z</pubDate>
+  </item><item>
+    <title><![CDATA[優化 ACL 權限查詢效能]]></title>
+    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261203-2</link>
+    <itunes:title><![CDATA[優化 ACL 權限查詢效能]]></itunes:title>
+    <itunes:author><![CDATA[buua436]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<p>perf: optimize ACL permission queries (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6760271418" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23101" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23101/hovercard" href="https://github.com/infiniflow/ragflow/pull/23101">#23101</a>)</p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<p>perf: optimize ACL permission queries (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6760271418" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23101" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23101/hovercard" href="https://github.com/infiniflow/ragflow/pull/23101">#23101</a>)</p>]]>
+    </description>
+    <content:encoded><![CDATA[<p>perf: optimize ACL permission queries (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6760271418" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23101" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23101/hovercard" href="https://github.com/infiniflow/ragflow/pull/23101">#23101</a>)</p>]]></content:encoded>
+    
+    <pubDate>2026-12-03T05:20:37.000Z</pubDate>
   </item><item>
     <title><![CDATA[# title
 dev-20261202
@@ -123,61 +179,5 @@ Fix test (#23044)]]></itunes:title>
     <content:encoded><![CDATA[<p>fix(parser): preserve link destinations in Markdown table cells (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6510271320" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/22605" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/22605/hovercard" href="https://github.com/infiniflow/ragflow/pull/22605">#22605</a>)</p>]]></content:encoded>
     
     <pubDate>2026-12-02T07:20:56.000Z</pubDate>
-  </item><item>
-    <title><![CDATA[修正透過存取使用者列出擁有者模型的功能]]></title>
-    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261202-5</link>
-    <itunes:title><![CDATA[修正透過存取使用者列出擁有者模型的功能]]></itunes:title>
-    <itunes:author><![CDATA[buua436]]></itunes:author>
-    <itunes:summary>
-      <![CDATA[<p>fix: list owner models through access user (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6735930583" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23063" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23063/hovercard" href="https://github.com/infiniflow/ragflow/pull/23063">#23063</a>)</p>]]>
-    </itunes:summary>
-    <description>
-      <![CDATA[<p>fix: list owner models through access user (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6735930583" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23063" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23063/hovercard" href="https://github.com/infiniflow/ragflow/pull/23063">#23063</a>)</p>]]>
-    </description>
-    <content:encoded><![CDATA[<p>fix: list owner models through access user (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6735930583" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23063" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23063/hovercard" href="https://github.com/infiniflow/ragflow/pull/23063">#23063</a>)</p>]]></content:encoded>
-    
-    <pubDate>2026-12-02T05:09:28.000Z</pubDate>
-  </item><item>
-    <title><![CDATA[修正解析器：傳遞 ctx 至 GetPDFPageCount，確保章節頁數僅計算一次]]></title>
-    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261202-4</link>
-    <itunes:title><![CDATA[修正解析器：傳遞 ctx 至 GetPDFPageCount，確保章節頁數僅計算一次]]></itunes:title>
-    <itunes:author><![CDATA[Solquick24]]></itunes:author>
-    <itunes:summary>
-      <![CDATA[<p>fix(parser): pass ctx to GetPDFPageCount and count chapter pages once…</p>]]>
-    </itunes:summary>
-    <description>
-      <![CDATA[<p>fix(parser): pass ctx to GetPDFPageCount and count chapter pages once…</p>]]>
-    </description>
-    <content:encoded><![CDATA[<p>fix(parser): pass ctx to GetPDFPageCount and count chapter pages once…</p>]]></content:encoded>
-    
-    <pubDate>2026-12-02T03:53:22.000Z</pubDate>
-  </item><item>
-    <title><![CDATA[移除未使用檔案 (dev-20261202-3)]]></title>
-    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261202-3</link>
-    <itunes:title><![CDATA[移除未使用檔案 (dev-20261202-3)]]></itunes:title>
-    <itunes:author><![CDATA[JinHai-CN]]></itunes:author>
-    <itunes:summary>
-      <![CDATA[<p>Signed-off-by: Jin Hai <a href="mailto:haijin.chn@gmail.com">haijin.chn@gmail.com</a></p>]]>
-    </itunes:summary>
-    <description>
-      <![CDATA[<p>Signed-off-by: Jin Hai <a href="mailto:haijin.chn@gmail.com">haijin.chn@gmail.com</a></p>]]>
-    </description>
-    <content:encoded><![CDATA[<p>Signed-off-by: Jin Hai <a href="mailto:haijin.chn@gmail.com">haijin.chn@gmail.com</a></p>]]></content:encoded>
-    
-    <pubDate>2026-12-02T02:47:23.000Z</pubDate>
-  </item><item>
-    <title><![CDATA[區塊新增與編輯改為非同步，欄位由文件推導]]></title>
-    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261202-2</link>
-    <itunes:title><![CDATA[區塊新增與編輯改為非同步，欄位由文件推導]]></itunes:title>
-    <itunes:author><![CDATA[xugangqiang]]></itunes:author>
-    <itunes:summary>
-      <![CDATA[<p>Make chunk add/edit asynchronous and derive fields from the document …</p>]]>
-    </itunes:summary>
-    <description>
-      <![CDATA[<p>Make chunk add/edit asynchronous and derive fields from the document …</p>]]>
-    </description>
-    <content:encoded><![CDATA[<p>Make chunk add/edit asynchronous and derive fields from the document …</p>]]></content:encoded>
-    
-    <pubDate>2026-12-02T02:17:04.000Z</pubDate>
   </item></channel>
 </rss>
