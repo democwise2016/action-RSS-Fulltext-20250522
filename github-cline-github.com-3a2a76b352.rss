@@ -3,7 +3,7 @@
     <title><![CDATA[cline Release [GH][RSS+]]]></title>
     <link>https://github.com/cline/cline/releases.atom</link>
     <image>
-      <url>https://fastly.picsum.photos/id/301/800/800.jpg?hmac=Fwx10S0oyeQ7YBWUhVHlDckUSSupic3Awz0EZCSquRM</url>
+      <url>https://fastly.picsum.photos/id/385/800/800.jpg?hmac=uz3B74Vd5no1YAusGEzcSnLlvX45OruNJcTlRi7KQys</url>
       <title>cline Release [GH][RSS+]</title>
       <link>https://github.com/cline/cline/releases.atom</link>
     </image>
@@ -28,7 +28,7 @@
     <itunes:owner>
       <itunes:name><![CDATA[cline Release [GH][RSS+]]]></itunes:name>
     </itunes:owner>
-    <itunes:image href="https://fastly.picsum.photos/id/301/800/800.jpg?hmac=Fwx10S0oyeQ7YBWUhVHlDckUSSupic3Awz0EZCSquRM"/>
+    <itunes:image href="https://fastly.picsum.photos/id/385/800/800.jpg?hmac=uz3B74Vd5no1YAusGEzcSnLlvX45OruNJcTlRi7KQys"/>
 <item>
     <title><![CDATA[v4.1.28更新：下架gpt-4o等棄用OpenAI模型，新增Concentrate與Prima Labs供應商]]></title>
     <link>https://github.com/cline/cline/releases/tag/v4.1.28</link>
