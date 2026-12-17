@@ -3,7 +3,7 @@
     <title><![CDATA[RagFlow Release [GH][RSS+]]]></title>
     <link>https://github.com/infiniflow/ragflow/releases.atom</link>
     <image>
-      <url>https://fastly.picsum.photos/id/788/800/800.jpg?hmac=Q5bI_OMOeQAhz2-fOAQS1bNCqcsAsrgrXGfwjMfDMyw</url>
+      <url>https://fastly.picsum.photos/id/665/800/800.jpg?hmac=qcvOsZb0w2h5DwCVhS7URwPppQOwogmyOZb12LAkwVI</url>
       <title>RagFlow Release [GH][RSS+]</title>
       <link>https://github.com/infiniflow/ragflow/releases.atom</link>
     </image>
@@ -28,21 +28,35 @@
     <itunes:owner>
       <itunes:name><![CDATA[RagFlow Release [GH][RSS+]]]></itunes:name>
     </itunes:owner>
-    <itunes:image href="https://fastly.picsum.photos/id/788/800/800.jpg?hmac=Q5bI_OMOeQAhz2-fOAQS1bNCqcsAsrgrXGfwjMfDMyw"/>
+    <itunes:image href="https://fastly.picsum.photos/id/665/800/800.jpg?hmac=qcvOsZb0w2h5DwCVhS7URwPppQOwogmyOZb12LAkwVI"/>
 <item>
-    <title><![CDATA[Nightly 版本於2026年12月16日基於 692a5a9 建立]]></title>
-    <link>https://github.com/infiniflow/ragflow/releases/tag/nightly</link>
-    <itunes:title><![CDATA[Nightly 版本於2026年12月16日基於 692a5a9 建立]]></itunes:title>
-    <itunes:author><![CDATA[yuzhichang]]></itunes:author>
+    <title><![CDATA[修復同步器：升級時保留連接器身分識別（#23655）]]></title>
+    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261217</link>
+    <itunes:title><![CDATA[修復同步器：升級時保留連接器身分識別（#23655）]]></itunes:title>
+    <itunes:author><![CDATA[6ba3i]]></itunes:author>
     <itunes:summary>
-      <![CDATA[<p>Release nightly created from <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/infiniflow/ragflow/commit/692a5a950a5791b2ea9e34fd4ee91314d546f63c/hovercard" href="https://github.com/infiniflow/ragflow/commit/692a5a950a5791b2ea9e34fd4ee91314d546f63c"><tt>692a5a9</tt></a> at 2026-12-16 13:13:04+00:00</p>]]>
+      <![CDATA[<p>fix(syncer): preserve connector identities across upgrades (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7022885463" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23655" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23655/hovercard" href="https://github.com/infiniflow/ragflow/pull/23655">#23655</a>)</p>]]>
     </itunes:summary>
     <description>
-      <![CDATA[<p>Release nightly created from <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/infiniflow/ragflow/commit/692a5a950a5791b2ea9e34fd4ee91314d546f63c/hovercard" href="https://github.com/infiniflow/ragflow/commit/692a5a950a5791b2ea9e34fd4ee91314d546f63c"><tt>692a5a9</tt></a> at 2026-12-16 13:13:04+00:00</p>]]>
+      <![CDATA[<p>fix(syncer): preserve connector identities across upgrades (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7022885463" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23655" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23655/hovercard" href="https://github.com/infiniflow/ragflow/pull/23655">#23655</a>)</p>]]>
     </description>
-    <content:encoded><![CDATA[<p>Release nightly created from <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/infiniflow/ragflow/commit/692a5a950a5791b2ea9e34fd4ee91314d546f63c/hovercard" href="https://github.com/infiniflow/ragflow/commit/692a5a950a5791b2ea9e34fd4ee91314d546f63c"><tt>692a5a9</tt></a> at 2026-12-16 13:13:04+00:00</p>]]></content:encoded>
+    <content:encoded><![CDATA[<p>fix(syncer): preserve connector identities across upgrades (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7022885463" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23655" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23655/hovercard" href="https://github.com/infiniflow/ragflow/pull/23655">#23655</a>)</p>]]></content:encoded>
     
-    <pubDate>2026-12-16T13:13:12.000Z</pubDate>
+    <pubDate>2026-12-17T01:54:34.000Z</pubDate>
+  </item><item>
+    <title><![CDATA[修正執行環境：保留僅因數值幅度溢位的檢查點編號]]></title>
+    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261217-2</link>
+    <itunes:title><![CDATA[修正執行環境：保留僅因數值幅度溢位的檢查點編號]]></itunes:title>
+    <itunes:author><![CDATA[DavidSche]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<p>fix(runtime): keep checkpoint numbers that only overflow in magnitude…</p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<p>fix(runtime): keep checkpoint numbers that only overflow in magnitude…</p>]]>
+    </description>
+    <content:encoded><![CDATA[<p>fix(runtime): keep checkpoint numbers that only overflow in magnitude…</p>]]></content:encoded>
+    
+    <pubDate>2026-12-17T09:45:48.000Z</pubDate>
   </item><item>
     <title><![CDATA[修正 Elasticsearch 等系統中確定為空的中繼資料下推結果]]></title>
     <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261216</link>
@@ -131,34 +145,6 @@
     <title><![CDATA[修正共用執行路徑中的角色預設模型解析]]></title>
     <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261215-12</link>
     <itunes:title><![CDATA[修正共用執行路徑中的角色預設模型解析]]></itunes:title>
-    <itunes:author><![CDATA[buua436]]></itunes:author>
-    <itunes:summary>
-      <![CDATA[<p>fix: resolve role-default models across shared runtime paths (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7020944611" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23643" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23643/hovercard" href="https://github.com/infiniflow/ragflow/pull/23643">#23643</a>)</p>]]>
-    </itunes:summary>
-    <description>
-      <![CDATA[<p>fix: resolve role-default models across shared runtime paths (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7020944611" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23643" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23643/hovercard" href="https://github.com/infiniflow/ragflow/pull/23643">#23643</a>)</p>]]>
-    </description>
-    <content:encoded><![CDATA[<p>fix: resolve role-default models across shared runtime paths (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7020944611" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23643" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23643/hovercard" href="https://github.com/infiniflow/ragflow/pull/23643">#23643</a>)</p>]]></content:encoded>
-    
-    <pubDate>2026-12-15T11:03:42.000Z</pubDate>
-  </item><item>
-    <title><![CDATA[修正共享執行環境路徑中的角色預設模型解析]]></title>
-    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261215-11</link>
-    <itunes:title><![CDATA[修正共享執行環境路徑中的角色預設模型解析]]></itunes:title>
-    <itunes:author><![CDATA[buua436]]></itunes:author>
-    <itunes:summary>
-      <![CDATA[<p>fix: resolve role-default models across shared runtime paths (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7020944611" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23643" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23643/hovercard" href="https://github.com/infiniflow/ragflow/pull/23643">#23643</a>)</p>]]>
-    </itunes:summary>
-    <description>
-      <![CDATA[<p>fix: resolve role-default models across shared runtime paths (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7020944611" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23643" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23643/hovercard" href="https://github.com/infiniflow/ragflow/pull/23643">#23643</a>)</p>]]>
-    </description>
-    <content:encoded><![CDATA[<p>fix: resolve role-default models across shared runtime paths (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7020944611" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23643" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23643/hovercard" href="https://github.com/infiniflow/ragflow/pull/23643">#23643</a>)</p>]]></content:encoded>
-    
-    <pubDate>2026-12-15T11:03:42.000Z</pubDate>
-  </item><item>
-    <title><![CDATA[修正共用執行路徑中的角色預設模型解析問題]]></title>
-    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261215-10</link>
-    <itunes:title><![CDATA[修正共用執行路徑中的角色預設模型解析問題]]></itunes:title>
     <itunes:author><![CDATA[buua436]]></itunes:author>
     <itunes:summary>
       <![CDATA[<p>fix: resolve role-default models across shared runtime paths (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7020944611" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23643" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23643/hovercard" href="https://github.com/infiniflow/ragflow/pull/23643">#23643</a>)</p>]]>
