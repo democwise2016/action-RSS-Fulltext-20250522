@@ -3,7 +3,7 @@
     <title><![CDATA[RagFlow Release [GH][RSS+]]]></title>
     <link>https://github.com/infiniflow/ragflow/releases.atom</link>
     <image>
-      <url>https://fastly.picsum.photos/id/156/800/800.jpg?hmac=Zmsl_BXhufelcy3t3uekDFTKHhUv_21pQDnh6oAb5Ec</url>
+      <url>https://fastly.picsum.photos/id/783/800/800.jpg?hmac=bZ7Fx_ZE9nU0jHQPem07lpx9ITPNBWs7aq-bVbh-XM0</url>
       <title>RagFlow Release [GH][RSS+]</title>
       <link>https://github.com/infiniflow/ragflow/releases.atom</link>
     </image>
@@ -28,21 +28,80 @@
     <itunes:owner>
       <itunes:name><![CDATA[RagFlow Release [GH][RSS+]]]></itunes:name>
     </itunes:owner>
-    <itunes:image href="https://fastly.picsum.photos/id/156/800/800.jpg?hmac=Zmsl_BXhufelcy3t3uekDFTKHhUv_21pQDnh6oAb5Ec"/>
+    <itunes:image href="https://fastly.picsum.photos/id/783/800/800.jpg?hmac=bZ7Fx_ZE9nU0jHQPem07lpx9ITPNBWs7aq-bVbh-XM0"/>
 <item>
-    <title><![CDATA[Nightly 版本發布：源自 a599bfb，於 2026 年 12 月 21 日建立]]></title>
-    <link>https://github.com/infiniflow/ragflow/releases/tag/nightly</link>
-    <itunes:title><![CDATA[Nightly 版本發布：源自 a599bfb，於 2026 年 12 月 21 日建立]]></itunes:title>
-    <itunes:author><![CDATA[yuzhichang]]></itunes:author>
+    <title><![CDATA[CLI 新增管理模式同步器與資料匯入器功能]]></title>
+    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261222</link>
+    <itunes:title><![CDATA[CLI 新增管理模式同步器與資料匯入器功能]]></itunes:title>
+    <itunes:author><![CDATA[JinHai-CN]]></itunes:author>
     <itunes:summary>
-      <![CDATA[<p>Release nightly created from <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/infiniflow/ragflow/commit/a599bfbc7b17b48aa914ba4c7310dbdeb6c4e1b1/hovercard" href="https://github.com/infiniflow/ragflow/commit/a599bfbc7b17b48aa914ba4c7310dbdeb6c4e1b1"><tt>a599bfb</tt></a> at 2026-12-21 13:11:45+00:00</p>]]>
+      <![CDATA[<p>Signed-off-by: Jin Hai <a href="mailto:haijin.chn@gmail.com">haijin.chn@gmail.com</a></p>]]>
     </itunes:summary>
     <description>
-      <![CDATA[<p>Release nightly created from <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/infiniflow/ragflow/commit/a599bfbc7b17b48aa914ba4c7310dbdeb6c4e1b1/hovercard" href="https://github.com/infiniflow/ragflow/commit/a599bfbc7b17b48aa914ba4c7310dbdeb6c4e1b1"><tt>a599bfb</tt></a> at 2026-12-21 13:11:45+00:00</p>]]>
+      <![CDATA[<p>Signed-off-by: Jin Hai <a href="mailto:haijin.chn@gmail.com">haijin.chn@gmail.com</a></p>]]>
     </description>
-    <content:encoded><![CDATA[<p>Release nightly created from <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/infiniflow/ragflow/commit/a599bfbc7b17b48aa914ba4c7310dbdeb6c4e1b1/hovercard" href="https://github.com/infiniflow/ragflow/commit/a599bfbc7b17b48aa914ba4c7310dbdeb6c4e1b1"><tt>a599bfb</tt></a> at 2026-12-21 13:11:45+00:00</p>]]></content:encoded>
+    <content:encoded><![CDATA[<p>Signed-off-by: Jin Hai <a href="mailto:haijin.chn@gmail.com">haijin.chn@gmail.com</a></p>]]></content:encoded>
     
-    <pubDate>2026-12-21T13:11:54.000Z</pubDate>
+    <pubDate>2026-12-22T06:41:55.000Z</pubDate>
+  </item><item>
+    <title><![CDATA[修正設定：將模型目錄加入設定檔]]></title>
+    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261222-5</link>
+    <itunes:title><![CDATA[修正設定：將模型目錄加入設定檔]]></itunes:title>
+    <itunes:author><![CDATA[JinHai-CN]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<p>Signed-off-by: Jin Hai <a href="mailto:haijin.chn@gmail.com">haijin.chn@gmail.com</a></p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<p>Signed-off-by: Jin Hai <a href="mailto:haijin.chn@gmail.com">haijin.chn@gmail.com</a></p>]]>
+    </description>
+    <content:encoded><![CDATA[<p>Signed-off-by: Jin Hai <a href="mailto:haijin.chn@gmail.com">haijin.chn@gmail.com</a></p>]]></content:encoded>
+    
+    <pubDate>2026-12-22T12:40:34.000Z</pubDate>
+  </item><item>
+    <title><![CDATA[修復遷移流程，恢復 Runner 與 Edition 的所有權]]></title>
+    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261222-4</link>
+    <itunes:title><![CDATA[修復遷移流程，恢復 Runner 與 Edition 的所有權]]></itunes:title>
+    <itunes:author><![CDATA[6ba3i]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<p>fix(migration): restore runner and edition ownership (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7182968364" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/24056" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/24056/hovercard" href="https://github.com/infiniflow/ragflow/pull/24056">#24056</a>)</p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<p>fix(migration): restore runner and edition ownership (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7182968364" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/24056" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/24056/hovercard" href="https://github.com/infiniflow/ragflow/pull/24056">#24056</a>)</p>]]>
+    </description>
+    <content:encoded><![CDATA[<p>fix(migration): restore runner and edition ownership (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7182968364" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/24056" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/24056/hovercard" href="https://github.com/infiniflow/ragflow/pull/24056">#24056</a>)</p>]]></content:encoded>
+    
+    <pubDate>2026-12-22T11:59:58.000Z</pubDate>
+  </item><item>
+    <title><![CDATA[CLI新增管理員模式下的 DeepDoc 功能]]></title>
+    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261222-3</link>
+    <itunes:title><![CDATA[CLI新增管理員模式下的 DeepDoc 功能]]></itunes:title>
+    <itunes:author><![CDATA[JinHai-CN]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<p>Signed-off-by: Jin Hai <a href="mailto:haijin.chn@gmail.com">haijin.chn@gmail.com</a></p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<p>Signed-off-by: Jin Hai <a href="mailto:haijin.chn@gmail.com">haijin.chn@gmail.com</a></p>]]>
+    </description>
+    <content:encoded><![CDATA[<p>Signed-off-by: Jin Hai <a href="mailto:haijin.chn@gmail.com">haijin.chn@gmail.com</a></p>]]></content:encoded>
+    
+    <pubDate>2026-12-22T10:13:28.000Z</pubDate>
+  </item><item>
+    <title><![CDATA[重構 DAO：移除建立使用者時的巢狀交易]]></title>
+    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261222-2</link>
+    <itunes:title><![CDATA[重構 DAO：移除建立使用者時的巢狀交易]]></itunes:title>
+    <itunes:author><![CDATA[Lynn-Inf]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<h3>Summary</h3>
+<p>As title.</p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<h3>Summary</h3>
+<p>As title.</p>]]>
+    </description>
+    <content:encoded><![CDATA[<h3>Summary</h3>
+<p>As title.</p>]]></content:encoded>
+    
+    <pubDate>2026-12-22T08:13:45.000Z</pubDate>
   </item><item>
     <title><![CDATA[修復聊天配置頁面決策模型顯示問題]]></title>
     <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261221</link>
@@ -99,75 +158,5 @@
     <content:encoded><![CDATA[<p>refactor(migrate): faster seed and merge model_type migrate stage (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="2039203660" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/2" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/2/hovercard" href="https://github.com/infiniflow/ragflow/pull/2">#2</a>…</p>]]></content:encoded>
     
     <pubDate>2026-12-21T05:59:44.000Z</pubDate>
-  </item><item>
-    <title><![CDATA[為 decision-model-value 檔案新增 Apache-2.0 授權標頭]]></title>
-    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261221-1</link>
-    <itunes:title><![CDATA[為 decision-model-value 檔案新增 Apache-2.0 授權標頭]]></itunes:title>
-    <itunes:author><![CDATA[jay77721]]></itunes:author>
-    <itunes:summary>
-      <![CDATA[<p>chore(web): add Apache-2.0 license headers to decision-model-value fi…</p>]]>
-    </itunes:summary>
-    <description>
-      <![CDATA[<p>chore(web): add Apache-2.0 license headers to decision-model-value fi…</p>]]>
-    </description>
-    <content:encoded><![CDATA[<p>chore(web): add Apache-2.0 license headers to decision-model-value fi…</p>]]></content:encoded>
-    
-    <pubDate>2026-12-21T02:24:11.000Z</pubDate>
-  </item><item>
-    <title><![CDATA[修正舊版模型設定 ID 標準化問題]]></title>
-    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261218</link>
-    <itunes:title><![CDATA[修正舊版模型設定 ID 標準化問題]]></itunes:title>
-    <itunes:author><![CDATA[buua436]]></itunes:author>
-    <itunes:summary>
-      <![CDATA[<p>fix: normalize legacy model configuration IDs (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7074906612" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23778" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23778/hovercard" href="https://github.com/infiniflow/ragflow/pull/23778">#23778</a>)</p>]]>
-    </itunes:summary>
-    <description>
-      <![CDATA[<p>fix: normalize legacy model configuration IDs (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7074906612" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23778" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23778/hovercard" href="https://github.com/infiniflow/ragflow/pull/23778">#23778</a>)</p>]]>
-    </description>
-    <content:encoded><![CDATA[<p>fix: normalize legacy model configuration IDs (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7074906612" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23778" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23778/hovercard" href="https://github.com/infiniflow/ragflow/pull/23778">#23778</a>)</p>]]></content:encoded>
-    
-    <pubDate>2026-12-18T02:02:49.000Z</pubDate>
-  </item><item>
-    <title><![CDATA[改以系統設計色彩取代 muted-foreground]]></title>
-    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261218-8</link>
-    <itunes:title><![CDATA[改以系統設計色彩取代 muted-foreground]]></itunes:title>
-    <itunes:author><![CDATA[cike8899]]></itunes:author>
-    <itunes:summary>
-      <![CDATA[<p>Feat: Replace <code>muted-foreground</code> with a system-designed color. (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7100043296" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23862" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23862/hovercard" href="https://github.com/infiniflow/ragflow/pull/23862">#23862</a>)</p>]]>
-    </itunes:summary>
-    <description>
-      <![CDATA[<p>Feat: Replace <code>muted-foreground</code> with a system-designed color. (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7100043296" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23862" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23862/hovercard" href="https://github.com/infiniflow/ragflow/pull/23862">#23862</a>)</p>]]>
-    </description>
-    <content:encoded><![CDATA[<p>Feat: Replace <code>muted-foreground</code> with a system-designed color. (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7100043296" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23862" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23862/hovercard" href="https://github.com/infiniflow/ragflow/pull/23862">#23862</a>)</p>]]></content:encoded>
-    
-    <pubDate>2026-12-18T11:07:13.000Z</pubDate>
-  </item><item>
-    <title><![CDATA[修正資料集嵌入回傳 UUID]]></title>
-    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261218-7</link>
-    <itunes:title><![CDATA[修正資料集嵌入回傳 UUID]]></itunes:title>
-    <itunes:author><![CDATA[Lynn-Inf]]></itunes:author>
-    <itunes:summary>
-      <![CDATA[<p>Fix: return uuid for dataset embedding (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7097886858" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23852" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23852/hovercard" href="https://github.com/infiniflow/ragflow/pull/23852">#23852</a>)</p>]]>
-    </itunes:summary>
-    <description>
-      <![CDATA[<p>Fix: return uuid for dataset embedding (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7097886858" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23852" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23852/hovercard" href="https://github.com/infiniflow/ragflow/pull/23852">#23852</a>)</p>]]>
-    </description>
-    <content:encoded><![CDATA[<p>Fix: return uuid for dataset embedding (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7097886858" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23852" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23852/hovercard" href="https://github.com/infiniflow/ragflow/pull/23852">#23852</a>)</p>]]></content:encoded>
-    
-    <pubDate>2026-12-18T08:51:54.000Z</pubDate>
-  </item><item>
-    <title><![CDATA[修復分類組件容錯移轉問題 (#23827)]]></title>
-    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261218-6</link>
-    <itunes:title><![CDATA[修復分類組件容錯移轉問題 (#23827)]]></itunes:title>
-    <itunes:author><![CDATA[Lynn-Inf]]></itunes:author>
-    <itunes:summary>
-      <![CDATA[<p>Fix: failover in categorize component (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7096738360" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23827" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23827/hovercard" href="https://github.com/infiniflow/ragflow/pull/23827">#23827</a>)</p>]]>
-    </itunes:summary>
-    <description>
-      <![CDATA[<p>Fix: failover in categorize component (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7096738360" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23827" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23827/hovercard" href="https://github.com/infiniflow/ragflow/pull/23827">#23827</a>)</p>]]>
-    </description>
-    <content:encoded><![CDATA[<p>Fix: failover in categorize component (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7096738360" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23827" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23827/hovercard" href="https://github.com/infiniflow/ragflow/pull/23827">#23827</a>)</p>]]></content:encoded>
-    
-    <pubDate>2026-12-18T07:38:49.000Z</pubDate>
   </item></channel>
 </rss>
