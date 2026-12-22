@@ -1,0 +1,295 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:media="http://www.rssboard.org/media-rss" version="2.0">
+  <channel>
+    <title><![CDATA[cline Release [GH][RSS+]]]></title>
+    <link>https://github.com/cline/cline/releases.atom</link>
+    <image>
+      <url>https://fastly.picsum.photos/id/554/800/800.jpg?hmac=ft-LbgMvfngPKHg2sqedSYlAKM7WtUyGSHeTOVGWRC4</url>
+      <title>cline Release [GH][RSS+]</title>
+      <link>https://github.com/cline/cline/releases.atom</link>
+    </image>
+    <language>en-us</language>
+    <atom:link href="https://github.com/cline/cline/releases.atom" rel="self" type="application/rss+xml"/>
+    <copyright><![CDATA[cline Release [GH][RSS+]]]></copyright>
+    <itunes:author><![CDATA[cline Release [GH][RSS+]]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[
+      <a href="https://github.com/cline/cline/releases" target="_blank">https://github.com/cline/cline/releases</a><br />
+<br />
+<a href="https://github.com/cline/cline/releases.atom" target="_blank">https://github.com/cline/cline/releases.atom</a>
+      ]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[
+      <a href="https://github.com/cline/cline/releases" target="_blank">https://github.com/cline/cline/releases</a><br />
+<br />
+<a href="https://github.com/cline/cline/releases.atom" target="_blank">https://github.com/cline/cline/releases.atom</a>
+      ]]>
+    </description>
+    <itunes:owner>
+      <itunes:name><![CDATA[cline Release [GH][RSS+]]]></itunes:name>
+    </itunes:owner>
+    <itunes:image href="https://fastly.picsum.photos/id/554/800/800.jpg?hmac=ft-LbgMvfngPKHg2sqedSYlAKM7WtUyGSHeTOVGWRC4"/>
+<item>
+    <title><![CDATA[v4.1.30 優化 Cline 點數與 ClinePass 結束公告提示及橫幅]]></title>
+    <link>https://github.com/cline/cline/releases/tag/v4.1.30</link>
+    <itunes:title><![CDATA[v4.1.30 優化 Cline 點數與 ClinePass 結束公告提示及橫幅]]></itunes:title>
+    <itunes:author><![CDATA[github-actions[bot]]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<h3>Fixed</h3>
+<ul>
+<li>Tidied the notice about Cline credits and ClinePass ending. The popup has a smaller title and even spacing, and the refund policy link is now a sentence in the body. The banner is one clickable strip that links to the announcement.</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/cline/cline/compare/v4.1.29...v4.1.30"><tt>v4.1.29...v4.1.30</tt></a></p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<h3>Fixed</h3>
+<ul>
+<li>Tidied the notice about Cline credits and ClinePass ending. The popup has a smaller title and even spacing, and the refund policy link is now a sentence in the body. The banner is one clickable strip that links to the announcement.</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/cline/cline/compare/v4.1.29...v4.1.30"><tt>v4.1.29...v4.1.30</tt></a></p>]]>
+    </description>
+    <content:encoded><![CDATA[<h3>Fixed</h3>
+<ul>
+<li>Tidied the notice about Cline credits and ClinePass ending. The popup has a smaller title and even spacing, and the refund policy link is now a sentence in the body. The banner is one clickable strip that links to the announcement.</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/cline/cline/compare/v4.1.29...v4.1.30"><tt>v4.1.29...v4.1.30</tt></a></p>]]></content:encoded>
+    
+    <pubDate>2026-12-16T20:55:46.000Z</pubDate>
+  </item><item>
+    <title><![CDATA[Cline v4.1.29 推出本機模型管理與資料夾信任確認，並修復多項問題]]></title>
+    <link>https://github.com/cline/cline/releases/tag/v4.1.29</link>
+    <itunes:title><![CDATA[Cline v4.1.29 推出本機模型管理與資料夾信任確認，並修復多項問題]]></itunes:title>
+    <itunes:author><![CDATA[github-actions[bot]]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<h3>Added</h3>
+<ul>
+<li>Settings has a <strong>Local Models</strong> tab for running models on this machine with Ollama or LM Studio. It shows your hardware, which runtimes are installed and running, your downloaded models, and recommended models with how well each fits. From there you can start the runtime, download, load, unload or delete a model, and switch Cline to it.</li>
+<li>Local Models: each downloaded model has a context length slider, any model can be downloaded by name or by pasting a Hugging Face link, and the runtime's server URL and API key can be set from the tab.</li>
+<li>Onboarding has a <strong>Run local model</strong> option.</li>
+<li>Cline now asks before starting in a folder you haven't trusted, since a folder's rules, skills, hooks and plugins load automatically. In a multi-root window it asks about each folder, and hooks from an untrusted folder are not loaded.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>Skills: the model now sees each skill's description, and can resolve files a skill refers to relative to the skill's folder.</li>
+<li>Refreshed the model catalog. Adds 8 providers and drops AI21 Labs, Clarifai, Jad AI and LLM Tech. Default models change for 90 providers.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Scrolling up in the chat with the keyboard no longer gets yanked back to the bottom while Cline is working. End turns auto-scroll back on.</li>
+<li>Compaction summaries keep the output of <code>run_commands</code> and <code>read_files</code>. Before, the summarizer saw those results as empty.</li>
+<li>Anthropic and Bedrock: prompt caching now advances through tool loops, so long tool runs no longer re-send every turn uncached.</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/cline/cline/compare/v4.1.28...v4.1.29"><tt>v4.1.28...v4.1.29</tt></a></p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<h3>Added</h3>
+<ul>
+<li>Settings has a <strong>Local Models</strong> tab for running models on this machine with Ollama or LM Studio. It shows your hardware, which runtimes are installed and running, your downloaded models, and recommended models with how well each fits. From there you can start the runtime, download, load, unload or delete a model, and switch Cline to it.</li>
+<li>Local Models: each downloaded model has a context length slider, any model can be downloaded by name or by pasting a Hugging Face link, and the runtime's server URL and API key can be set from the tab.</li>
+<li>Onboarding has a <strong>Run local model</strong> option.</li>
+<li>Cline now asks before starting in a folder you haven't trusted, since a folder's rules, skills, hooks and plugins load automatically. In a multi-root window it asks about each folder, and hooks from an untrusted folder are not loaded.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>Skills: the model now sees each skill's description, and can resolve files a skill refers to relative to the skill's folder.</li>
+<li>Refreshed the model catalog. Adds 8 providers and drops AI21 Labs, Clarifai, Jad AI and LLM Tech. Default models change for 90 providers.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Scrolling up in the chat with the keyboard no longer gets yanked back to the bottom while Cline is working. End turns auto-scroll back on.</li>
+<li>Compaction summaries keep the output of <code>run_commands</code> and <code>read_files</code>. Before, the summarizer saw those results as empty.</li>
+<li>Anthropic and Bedrock: prompt caching now advances through tool loops, so long tool runs no longer re-send every turn uncached.</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/cline/cline/compare/v4.1.28...v4.1.29"><tt>v4.1.28...v4.1.29</tt></a></p>]]>
+    </description>
+    <content:encoded><![CDATA[<h3>Added</h3>
+<ul>
+<li>Settings has a <strong>Local Models</strong> tab for running models on this machine with Ollama or LM Studio. It shows your hardware, which runtimes are installed and running, your downloaded models, and recommended models with how well each fits. From there you can start the runtime, download, load, unload or delete a model, and switch Cline to it.</li>
+<li>Local Models: each downloaded model has a context length slider, any model can be downloaded by name or by pasting a Hugging Face link, and the runtime's server URL and API key can be set from the tab.</li>
+<li>Onboarding has a <strong>Run local model</strong> option.</li>
+<li>Cline now asks before starting in a folder you haven't trusted, since a folder's rules, skills, hooks and plugins load automatically. In a multi-root window it asks about each folder, and hooks from an untrusted folder are not loaded.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>Skills: the model now sees each skill's description, and can resolve files a skill refers to relative to the skill's folder.</li>
+<li>Refreshed the model catalog. Adds 8 providers and drops AI21 Labs, Clarifai, Jad AI and LLM Tech. Default models change for 90 providers.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Scrolling up in the chat with the keyboard no longer gets yanked back to the bottom while Cline is working. End turns auto-scroll back on.</li>
+<li>Compaction summaries keep the output of <code>run_commands</code> and <code>read_files</code>. Before, the summarizer saw those results as empty.</li>
+<li>Anthropic and Bedrock: prompt caching now advances through tool loops, so long tool runs no longer re-send every turn uncached.</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/cline/cline/compare/v4.1.28...v4.1.29"><tt>v4.1.28...v4.1.29</tt></a></p>]]></content:encoded>
+    
+    <pubDate>2026-12-16T17:34:40.000Z</pubDate>
+  </item><item>
+    <title><![CDATA[# title
+sdk/ui/v0.2.3
+
+# content
+
+@cline/ui@0.2.3]]></title>
+    <link>https://github.com/cline/cline/releases/tag/sdk%2Fui%2Fv0.2.3</link>
+    <itunes:title><![CDATA[# title
+sdk/ui/v0.2.3
+
+# content
+
+@cline/ui@0.2.3]]></itunes:title>
+    <itunes:author><![CDATA[github-actions[bot]]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<p>@cline/ui@0.2.3</p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<p>@cline/ui@0.2.3</p>]]>
+    </description>
+    <content:encoded><![CDATA[<p>@cline/ui@0.2.3</p>]]></content:encoded>
+    
+    <pubDate>2026-12-16T16:21:26.000Z</pubDate>
+  </item><item>
+    <title><![CDATA[共享 SDK 發布 v0.2.3]]></title>
+    <link>https://github.com/cline/cline/releases/tag/sdk%2Fshared%2Fv0.2.3</link>
+    <itunes:title><![CDATA[共享 SDK 發布 v0.2.3]]></itunes:title>
+    <itunes:author><![CDATA[github-actions[bot]]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<p>@cline/shared@0.2.3</p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<p>@cline/shared@0.2.3</p>]]>
+    </description>
+    <content:encoded><![CDATA[<p>@cline/shared@0.2.3</p>]]></content:encoded>
+    
+    <pubDate>2026-12-16T16:21:14.000Z</pubDate>
+  </item><item>
+    <title><![CDATA[{"error":"Content not found or expired."}]]></title>
+    <link>https://github.com/cline/cline/releases/tag/sdk%2Fsdk%2Fv0.2.3</link>
+    <itunes:title><![CDATA[{"error":"Content not found or expired."}]]></itunes:title>
+    <itunes:author><![CDATA[github-actions[bot]]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<ul>
+<li>Local model management moved into the SDK. <code>@cline/core</code> exports <code>getLocalModelsStatus</code>, <code>LOCAL_RUNTIME_BACKENDS</code>, <code>startLocalModelPull</code> and <code>cancelLocalModelPull</code> for Ollama and LM Studio. <code>@cline/shared</code> exports <code>LOCAL_MODEL_CATALOG</code>, <code>evaluateLocalModelFit</code> and <code>getRecommendedLocalModel</code>. <code>@cline/core</code> now depends on <code>ollama</code></li>
+<li><code>@cline/shared/storage</code> adds a trusted-folder allow list: <code>isWorkspaceTrusted</code>, <code>trustWorkspace</code> and <code>resolveTrustedWorkspacesPath</code>. Trust applies to the exact folder, not its children. Folders inside Cline's own directories are always trusted</li>
+<li>The skills tool now lists each skill's description, and every skill's instructions start with a <code>&lt;skill-root&gt;</code> tag so the model can resolve the skill's relative paths. Before, only agent-plugin skills had it. Derived session titles skip the tag</li>
+<li>Compaction summaries keep structured tool results such as <code>run_commands</code> and <code>read_files</code> output. Before, the summarizer saw them as empty. Nested image payloads are left out</li>
+<li>Anthropic: the prompt cache now advances through tool loops. Before, every tool-result turn after the last user message was re-sent uncached</li>
+<li>Bedrock: the prompt-cache checkpoint now advances through tool results</li>
+<li>The Dify provider is vendored into <code>@cline/llms</code>, so installing it no longer pulls in <code>undici</code> 5.29.0 or <code>@fastify/busboy</code> 2.1.1. Dify requests and attachment uploads now use the caller's <code>fetch</code></li>
+<li>Refreshed the bundled model catalog. Adds AMD Token Lab, Gnani AI, Kimchi Inference, Respan, SayGM, SubQ, Tencent Token Plan (International) and Token Harbor. Drops AI21 Labs, Clarifai, Jad AI and LLM Tech. GitHub Copilot now reads <code>COPILOT_GITHUB_TOKEN</code> instead of <code>GITHUB_TOKEN</code>. Base URLs change for Alibaba Token Plan (both regions) and Inference. Default models change for 90 providers. The Cline list drops <code>reflection/beam-free</code>, and ClinePass drops Muse Spark 1.3 Contributor</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/cline/cline/compare/sdk/sdk/v0.2.2...sdk/sdk/v0.2.3"><tt>sdk/sdk/v0.2.2...sdk/sdk/v0.2.3</tt></a></p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<ul>
+<li>Local model management moved into the SDK. <code>@cline/core</code> exports <code>getLocalModelsStatus</code>, <code>LOCAL_RUNTIME_BACKENDS</code>, <code>startLocalModelPull</code> and <code>cancelLocalModelPull</code> for Ollama and LM Studio. <code>@cline/shared</code> exports <code>LOCAL_MODEL_CATALOG</code>, <code>evaluateLocalModelFit</code> and <code>getRecommendedLocalModel</code>. <code>@cline/core</code> now depends on <code>ollama</code></li>
+<li><code>@cline/shared/storage</code> adds a trusted-folder allow list: <code>isWorkspaceTrusted</code>, <code>trustWorkspace</code> and <code>resolveTrustedWorkspacesPath</code>. Trust applies to the exact folder, not its children. Folders inside Cline's own directories are always trusted</li>
+<li>The skills tool now lists each skill's description, and every skill's instructions start with a <code>&lt;skill-root&gt;</code> tag so the model can resolve the skill's relative paths. Before, only agent-plugin skills had it. Derived session titles skip the tag</li>
+<li>Compaction summaries keep structured tool results such as <code>run_commands</code> and <code>read_files</code> output. Before, the summarizer saw them as empty. Nested image payloads are left out</li>
+<li>Anthropic: the prompt cache now advances through tool loops. Before, every tool-result turn after the last user message was re-sent uncached</li>
+<li>Bedrock: the prompt-cache checkpoint now advances through tool results</li>
+<li>The Dify provider is vendored into <code>@cline/llms</code>, so installing it no longer pulls in <code>undici</code> 5.29.0 or <code>@fastify/busboy</code> 2.1.1. Dify requests and attachment uploads now use the caller's <code>fetch</code></li>
+<li>Refreshed the bundled model catalog. Adds AMD Token Lab, Gnani AI, Kimchi Inference, Respan, SayGM, SubQ, Tencent Token Plan (International) and Token Harbor. Drops AI21 Labs, Clarifai, Jad AI and LLM Tech. GitHub Copilot now reads <code>COPILOT_GITHUB_TOKEN</code> instead of <code>GITHUB_TOKEN</code>. Base URLs change for Alibaba Token Plan (both regions) and Inference. Default models change for 90 providers. The Cline list drops <code>reflection/beam-free</code>, and ClinePass drops Muse Spark 1.3 Contributor</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/cline/cline/compare/sdk/sdk/v0.2.2...sdk/sdk/v0.2.3"><tt>sdk/sdk/v0.2.2...sdk/sdk/v0.2.3</tt></a></p>]]>
+    </description>
+    <content:encoded><![CDATA[<ul>
+<li>Local model management moved into the SDK. <code>@cline/core</code> exports <code>getLocalModelsStatus</code>, <code>LOCAL_RUNTIME_BACKENDS</code>, <code>startLocalModelPull</code> and <code>cancelLocalModelPull</code> for Ollama and LM Studio. <code>@cline/shared</code> exports <code>LOCAL_MODEL_CATALOG</code>, <code>evaluateLocalModelFit</code> and <code>getRecommendedLocalModel</code>. <code>@cline/core</code> now depends on <code>ollama</code></li>
+<li><code>@cline/shared/storage</code> adds a trusted-folder allow list: <code>isWorkspaceTrusted</code>, <code>trustWorkspace</code> and <code>resolveTrustedWorkspacesPath</code>. Trust applies to the exact folder, not its children. Folders inside Cline's own directories are always trusted</li>
+<li>The skills tool now lists each skill's description, and every skill's instructions start with a <code>&lt;skill-root&gt;</code> tag so the model can resolve the skill's relative paths. Before, only agent-plugin skills had it. Derived session titles skip the tag</li>
+<li>Compaction summaries keep structured tool results such as <code>run_commands</code> and <code>read_files</code> output. Before, the summarizer saw them as empty. Nested image payloads are left out</li>
+<li>Anthropic: the prompt cache now advances through tool loops. Before, every tool-result turn after the last user message was re-sent uncached</li>
+<li>Bedrock: the prompt-cache checkpoint now advances through tool results</li>
+<li>The Dify provider is vendored into <code>@cline/llms</code>, so installing it no longer pulls in <code>undici</code> 5.29.0 or <code>@fastify/busboy</code> 2.1.1. Dify requests and attachment uploads now use the caller's <code>fetch</code></li>
+<li>Refreshed the bundled model catalog. Adds AMD Token Lab, Gnani AI, Kimchi Inference, Respan, SayGM, SubQ, Tencent Token Plan (International) and Token Harbor. Drops AI21 Labs, Clarifai, Jad AI and LLM Tech. GitHub Copilot now reads <code>COPILOT_GITHUB_TOKEN</code> instead of <code>GITHUB_TOKEN</code>. Base URLs change for Alibaba Token Plan (both regions) and Inference. Default models change for 90 providers. The Cline list drops <code>reflection/beam-free</code>, and ClinePass drops Muse Spark 1.3 Contributor</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/cline/cline/compare/sdk/sdk/v0.2.2...sdk/sdk/v0.2.3"><tt>sdk/sdk/v0.2.2...sdk/sdk/v0.2.3</tt></a></p>]]></content:encoded>
+    
+    <pubDate>2026-12-16T16:21:39.000Z</pubDate>
+  </item><item>
+    <title><![CDATA[Cline LLMs SDK 更新至 v0.2.3]]></title>
+    <link>https://github.com/cline/cline/releases/tag/sdk%2Fllms%2Fv0.2.3</link>
+    <itunes:title><![CDATA[Cline LLMs SDK 更新至 v0.2.3]]></itunes:title>
+    <itunes:author><![CDATA[github-actions[bot]]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<p>@cline/llms@0.2.3</p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<p>@cline/llms@0.2.3</p>]]>
+    </description>
+    <content:encoded><![CDATA[<p>@cline/llms@0.2.3</p>]]></content:encoded>
+    
+    <pubDate>2026-12-16T16:21:17.000Z</pubDate>
+  </item><item>
+    <title><![CDATA[Cline Core SDK 版本 v0.2.3]]></title>
+    <link>https://github.com/cline/cline/releases/tag/sdk%2Fcore%2Fv0.2.3</link>
+    <itunes:title><![CDATA[Cline Core SDK 版本 v0.2.3]]></itunes:title>
+    <itunes:author><![CDATA[github-actions[bot]]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<p>@cline/core@0.2.3</p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<p>@cline/core@0.2.3</p>]]>
+    </description>
+    <content:encoded><![CDATA[<p>@cline/core@0.2.3</p>]]></content:encoded>
+    
+    <pubDate>2026-12-16T16:21:22.000Z</pubDate>
+  </item><item>
+    <title><![CDATA[Cline Agents 發布 v0.2.3版]]></title>
+    <link>https://github.com/cline/cline/releases/tag/sdk%2Fagents%2Fv0.2.3</link>
+    <itunes:title><![CDATA[Cline Agents 發布 v0.2.3版]]></itunes:title>
+    <itunes:author><![CDATA[github-actions[bot]]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<p>@cline/agents@0.2.3</p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<p>@cline/agents@0.2.3</p>]]>
+    </description>
+    <content:encoded><![CDATA[<p>@cline/agents@0.2.3</p>]]></content:encoded>
+    
+    <pubDate>2026-12-16T16:21:19.000Z</pubDate>
+  </item><item>
+    <title><![CDATA[Cline CLI 3.0.77 推出本地模型管理、工作區信任確認與多項安全及模型更新]]></title>
+    <link>https://github.com/cline/cline/releases/tag/cli-v3.0.77</link>
+    <itunes:title><![CDATA[Cline CLI 3.0.77 推出本地模型管理、工作區信任確認與多項安全及模型更新]]></itunes:title>
+    <itunes:author><![CDATA[github-actions[bot]]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<ul>
+<li>New <code>cline local</code> command for running models on this machine with Ollama or LM Studio. It shows your hardware, which runtimes are installed and running, your downloaded models, and recommended models with how well each fits. From there you can start the runtime, download, load, unload or delete a model, and switch Cline to it. <code>--json</code> or a non-terminal prints the same information</li>
+<li>The same screen opens from <code>/settings</code> → Local models, and from Run local model in the first-run welcome menu</li>
+<li>Cline now asks before starting in a folder you haven't trusted, since a folder's rules, skills, hooks and plugins load automatically. Non-interactive runs in an untrusted folder exit 1. Set <code>CLINE_TRUST_WORKSPACE=1</code> to allow them in CI and scripts</li>
+<li>Skills: the model now sees each skill's description, and can resolve files a skill refers to relative to the skill's folder</li>
+<li>Compaction summaries keep the output of <code>run_commands</code> and <code>read_files</code>. Before, the summarizer saw those results as empty</li>
+<li>Anthropic and Bedrock: prompt caching now advances through tool loops, so long tool runs no longer re-send every turn uncached</li>
+<li>Security: <code>npm install cline</code> no longer installs <code>undici</code> 5.29.0. Dify requests now go through your proxy settings</li>
+<li>Refreshed the model catalog. Adds 8 providers and drops AI21 Labs, Clarifai, Jad AI and LLM Tech. GitHub Copilot now reads <code>COPILOT_GITHUB_TOKEN</code> instead of <code>GITHUB_TOKEN</code>. Default models change for 90 providers</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/cline/cline/compare/cli-v3.0.76...cli-v3.0.77"><tt>cli-v3.0.76...cli-v3.0.77</tt></a></p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<ul>
+<li>New <code>cline local</code> command for running models on this machine with Ollama or LM Studio. It shows your hardware, which runtimes are installed and running, your downloaded models, and recommended models with how well each fits. From there you can start the runtime, download, load, unload or delete a model, and switch Cline to it. <code>--json</code> or a non-terminal prints the same information</li>
+<li>The same screen opens from <code>/settings</code> → Local models, and from Run local model in the first-run welcome menu</li>
+<li>Cline now asks before starting in a folder you haven't trusted, since a folder's rules, skills, hooks and plugins load automatically. Non-interactive runs in an untrusted folder exit 1. Set <code>CLINE_TRUST_WORKSPACE=1</code> to allow them in CI and scripts</li>
+<li>Skills: the model now sees each skill's description, and can resolve files a skill refers to relative to the skill's folder</li>
+<li>Compaction summaries keep the output of <code>run_commands</code> and <code>read_files</code>. Before, the summarizer saw those results as empty</li>
+<li>Anthropic and Bedrock: prompt caching now advances through tool loops, so long tool runs no longer re-send every turn uncached</li>
+<li>Security: <code>npm install cline</code> no longer installs <code>undici</code> 5.29.0. Dify requests now go through your proxy settings</li>
+<li>Refreshed the model catalog. Adds 8 providers and drops AI21 Labs, Clarifai, Jad AI and LLM Tech. GitHub Copilot now reads <code>COPILOT_GITHUB_TOKEN</code> instead of <code>GITHUB_TOKEN</code>. Default models change for 90 providers</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/cline/cline/compare/cli-v3.0.76...cli-v3.0.77"><tt>cli-v3.0.76...cli-v3.0.77</tt></a></p>]]>
+    </description>
+    <content:encoded><![CDATA[<ul>
+<li>New <code>cline local</code> command for running models on this machine with Ollama or LM Studio. It shows your hardware, which runtimes are installed and running, your downloaded models, and recommended models with how well each fits. From there you can start the runtime, download, load, unload or delete a model, and switch Cline to it. <code>--json</code> or a non-terminal prints the same information</li>
+<li>The same screen opens from <code>/settings</code> → Local models, and from Run local model in the first-run welcome menu</li>
+<li>Cline now asks before starting in a folder you haven't trusted, since a folder's rules, skills, hooks and plugins load automatically. Non-interactive runs in an untrusted folder exit 1. Set <code>CLINE_TRUST_WORKSPACE=1</code> to allow them in CI and scripts</li>
+<li>Skills: the model now sees each skill's description, and can resolve files a skill refers to relative to the skill's folder</li>
+<li>Compaction summaries keep the output of <code>run_commands</code> and <code>read_files</code>. Before, the summarizer saw those results as empty</li>
+<li>Anthropic and Bedrock: prompt caching now advances through tool loops, so long tool runs no longer re-send every turn uncached</li>
+<li>Security: <code>npm install cline</code> no longer installs <code>undici</code> 5.29.0. Dify requests now go through your proxy settings</li>
+<li>Refreshed the model catalog. Adds 8 providers and drops AI21 Labs, Clarifai, Jad AI and LLM Tech. GitHub Copilot now reads <code>COPILOT_GITHUB_TOKEN</code> instead of <code>GITHUB_TOKEN</code>. Default models change for 90 providers</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/cline/cline/compare/cli-v3.0.76...cli-v3.0.77"><tt>cli-v3.0.76...cli-v3.0.77</tt></a></p>]]></content:encoded>
+    
+    <pubDate>2026-12-16T16:42:05.000Z</pubDate>
+  </item></channel>
+</rss>
