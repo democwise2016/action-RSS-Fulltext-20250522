@@ -3,7 +3,7 @@
     <title><![CDATA[RagFlow Release [GH][RSS+]]]></title>
     <link>https://github.com/infiniflow/ragflow/releases.atom</link>
     <image>
-      <url>https://fastly.picsum.photos/id/335/800/800.jpg?hmac=Il68ZpWdDY0tbKl-OFu70fqz1sGlUi4WsOBlc0UeoGw</url>
+      <url>https://fastly.picsum.photos/id/665/800/800.jpg?hmac=qcvOsZb0w2h5DwCVhS7URwPppQOwogmyOZb12LAkwVI</url>
       <title>RagFlow Release [GH][RSS+]</title>
       <link>https://github.com/infiniflow/ragflow/releases.atom</link>
     </image>
@@ -28,8 +28,22 @@
     <itunes:owner>
       <itunes:name><![CDATA[RagFlow Release [GH][RSS+]]]></itunes:name>
     </itunes:owner>
-    <itunes:image href="https://fastly.picsum.photos/id/335/800/800.jpg?hmac=Il68ZpWdDY0tbKl-OFu70fqz1sGlUi4WsOBlc0UeoGw"/>
+    <itunes:image href="https://fastly.picsum.photos/id/665/800/800.jpg?hmac=qcvOsZb0w2h5DwCVhS7URwPppQOwogmyOZb12LAkwVI"/>
 <item>
+    <title><![CDATA[Nightly 版本於2026年12月23日發布，源自提交 149f743]]></title>
+    <link>https://github.com/infiniflow/ragflow/releases/tag/nightly</link>
+    <itunes:title><![CDATA[Nightly 版本於2026年12月23日發布，源自提交 149f743]]></itunes:title>
+    <itunes:author><![CDATA[yuzhichang]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<p>Release nightly created from <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/infiniflow/ragflow/commit/149f74309023be8a1f7e9541243d56ee66153b9b/hovercard" href="https://github.com/infiniflow/ragflow/commit/149f74309023be8a1f7e9541243d56ee66153b9b"><tt>149f743</tt></a> at 2026-12-23 13:12:28+00:00</p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<p>Release nightly created from <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/infiniflow/ragflow/commit/149f74309023be8a1f7e9541243d56ee66153b9b/hovercard" href="https://github.com/infiniflow/ragflow/commit/149f74309023be8a1f7e9541243d56ee66153b9b"><tt>149f743</tt></a> at 2026-12-23 13:12:28+00:00</p>]]>
+    </description>
+    <content:encoded><![CDATA[<p>Release nightly created from <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/infiniflow/ragflow/commit/149f74309023be8a1f7e9541243d56ee66153b9b/hovercard" href="https://github.com/infiniflow/ragflow/commit/149f74309023be8a1f7e9541243d56ee66153b9b"><tt>149f743</tt></a> at 2026-12-23 13:12:28+00:00</p>]]></content:encoded>
+    
+    <pubDate>2026-12-23T13:12:39.000Z</pubDate>
+  </item><item>
     <title><![CDATA[修正資料匯入：共用早期解析暫停並處理取消頁面進度持續性]]></title>
     <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261223</link>
     <itunes:title><![CDATA[修正資料匯入：共用早期解析暫停並處理取消頁面進度持續性]]></itunes:title>
@@ -43,6 +57,20 @@
     <content:encoded><![CDATA[<p>fix(ingestion): share early parse hold and canceled page progress con…</p>]]></content:encoded>
     
     <pubDate>2026-12-23T02:23:15.000Z</pubDate>
+  </item><item>
+    <title><![CDATA[CLI 修復：新增更多命令（#24111）]]></title>
+    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261223-2</link>
+    <itunes:title><![CDATA[CLI 修復：新增更多命令（#24111）]]></itunes:title>
+    <itunes:author><![CDATA[JinHai-CN]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<p>Signed-off-by: Jin Hai <a href="mailto:haijin.chn@gmail.com">haijin.chn@gmail.com</a></p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<p>Signed-off-by: Jin Hai <a href="mailto:haijin.chn@gmail.com">haijin.chn@gmail.com</a></p>]]>
+    </description>
+    <content:encoded><![CDATA[<p>Signed-off-by: Jin Hai <a href="mailto:haijin.chn@gmail.com">haijin.chn@gmail.com</a></p>]]></content:encoded>
+    
+    <pubDate>2026-12-23T10:30:50.000Z</pubDate>
   </item><item>
     <title><![CDATA[CLI 新增管理模式同步器與資料匯入器功能]]></title>
     <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261222</link>
@@ -144,19 +172,5 @@
     <content:encoded><![CDATA[<p>fix(deepdoc):Add shared constant for standalone DeepDoc model directo…</p>]]></content:encoded>
     
     <pubDate>2026-12-21T07:00:10.000Z</pubDate>
-  </item><item>
-    <title><![CDATA[新增 PDF 頁面渲染與 OCR 請求大小限制]]></title>
-    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261221-3</link>
-    <itunes:title><![CDATA[新增 PDF 頁面渲染與 OCR 請求大小限制]]></itunes:title>
-    <itunes:author><![CDATA[jay77721]]></itunes:author>
-    <itunes:summary>
-      <![CDATA[<p>feat(pdf): bound oversized page rendering and OCR requests (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7100757044" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23865" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23865/hovercard" href="https://github.com/infiniflow/ragflow/pull/23865">#23865</a>)</p>]]>
-    </itunes:summary>
-    <description>
-      <![CDATA[<p>feat(pdf): bound oversized page rendering and OCR requests (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7100757044" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23865" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23865/hovercard" href="https://github.com/infiniflow/ragflow/pull/23865">#23865</a>)</p>]]>
-    </description>
-    <content:encoded><![CDATA[<p>feat(pdf): bound oversized page rendering and OCR requests (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7100757044" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/23865" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/23865/hovercard" href="https://github.com/infiniflow/ragflow/pull/23865">#23865</a>)</p>]]></content:encoded>
-    
-    <pubDate>2026-12-21T06:05:58.000Z</pubDate>
   </item></channel>
 </rss>
