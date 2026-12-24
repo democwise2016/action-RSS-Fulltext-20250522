@@ -3,7 +3,7 @@
     <title><![CDATA[cline Release [GH][RSS+]]]></title>
     <link>https://github.com/cline/cline/releases.atom</link>
     <image>
-      <url>https://fastly.picsum.photos/id/767/800/800.jpg?hmac=Ky4hk6bPPlcjVb0ZzOhIuO4kRJlOIjwtH06KNnWzXss</url>
+      <url>https://fastly.picsum.photos/id/201/800/800.jpg?hmac=Bk3K8Kq_yl--xVd9lDapSE54drKcT_77rrN9TSkFSrM</url>
       <title>cline Release [GH][RSS+]</title>
       <link>https://github.com/cline/cline/releases.atom</link>
     </image>
@@ -28,7 +28,7 @@
     <itunes:owner>
       <itunes:name><![CDATA[cline Release [GH][RSS+]]]></itunes:name>
     </itunes:owner>
-    <itunes:image href="https://fastly.picsum.photos/id/767/800/800.jpg?hmac=Ky4hk6bPPlcjVb0ZzOhIuO4kRJlOIjwtH06KNnWzXss"/>
+    <itunes:image href="https://fastly.picsum.photos/id/201/800/800.jpg?hmac=Bk3K8Kq_yl--xVd9lDapSE54drKcT_77rrN9TSkFSrM"/>
 <item>
     <title><![CDATA[v4.1.30 優化 Cline 點數與 ClinePass 結束公告提示及橫幅]]></title>
     <link>https://github.com/cline/cline/releases/tag/v4.1.30</link>
