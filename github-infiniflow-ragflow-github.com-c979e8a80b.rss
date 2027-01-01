@@ -3,7 +3,7 @@
     <title><![CDATA[RagFlow Release [GH][RSS+]]]></title>
     <link>https://github.com/infiniflow/ragflow/releases.atom</link>
     <image>
-      <url>https://fastly.picsum.photos/id/568/800/800.jpg?hmac=CRhmiJMo6o51jM8PC5fc4ZFUSF3Prjk45DbgdXPDQnY</url>
+      <url>https://fastly.picsum.photos/id/726/800/800.jpg?hmac=l_WT3OKQG0U6hqQrzGVF0l3sHLWqL1Ci4tGVmEyKpAU</url>
       <title>RagFlow Release [GH][RSS+]</title>
       <link>https://github.com/infiniflow/ragflow/releases.atom</link>
     </image>
@@ -28,8 +28,22 @@
     <itunes:owner>
       <itunes:name><![CDATA[RagFlow Release [GH][RSS+]]]></itunes:name>
     </itunes:owner>
-    <itunes:image href="https://fastly.picsum.photos/id/568/800/800.jpg?hmac=CRhmiJMo6o51jM8PC5fc4ZFUSF3Prjk45DbgdXPDQnY"/>
+    <itunes:image href="https://fastly.picsum.photos/id/726/800/800.jpg?hmac=l_WT3OKQG0U6hqQrzGVF0l3sHLWqL1Ci4tGVmEyKpAU"/>
 <item>
+    <title><![CDATA[dev-20270101系統重構：使用者刪除功能移入管理員後台]]></title>
+    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20270101</link>
+    <itunes:title><![CDATA[dev-20270101系統重構：使用者刪除功能移入管理員後台]]></itunes:title>
+    <itunes:author><![CDATA[wangq8]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<p>Refactor: move user deletion into admin (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7421789219" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/24674" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/24674/hovercard" href="https://github.com/infiniflow/ragflow/pull/24674">#24674</a>)</p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<p>Refactor: move user deletion into admin (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7421789219" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/24674" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/24674/hovercard" href="https://github.com/infiniflow/ragflow/pull/24674">#24674</a>)</p>]]>
+    </description>
+    <content:encoded><![CDATA[<p>Refactor: move user deletion into admin (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7421789219" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/24674" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/24674/hovercard" href="https://github.com/infiniflow/ragflow/pull/24674">#24674</a>)</p>]]></content:encoded>
+    
+    <pubDate>2027-01-01T02:03:06.000Z</pubDate>
+  </item><item>
     <title><![CDATA[Nightly 版本釋出：於 2026-12-31 基於 Commit d8a3306 建立]]></title>
     <link>https://github.com/infiniflow/ragflow/releases/tag/nightly</link>
     <itunes:title><![CDATA[Nightly 版本釋出：於 2026-12-31 基於 Commit d8a3306 建立]]></itunes:title>
@@ -145,20 +159,6 @@
     <title><![CDATA[Connector 重構：分離 SQL 與交易處理 (#24524)]]></title>
     <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261231-4</link>
     <itunes:title><![CDATA[Connector 重構：分離 SQL 與交易處理 (#24524)]]></itunes:title>
-    <itunes:author><![CDATA[6ba3i]]></itunes:author>
-    <itunes:summary>
-      <![CDATA[<p>refactor(connector): separate SQL and transactions (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7380054756" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/24524" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/24524/hovercard" href="https://github.com/infiniflow/ragflow/pull/24524">#24524</a>)</p>]]>
-    </itunes:summary>
-    <description>
-      <![CDATA[<p>refactor(connector): separate SQL and transactions (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7380054756" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/24524" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/24524/hovercard" href="https://github.com/infiniflow/ragflow/pull/24524">#24524</a>)</p>]]>
-    </description>
-    <content:encoded><![CDATA[<p>refactor(connector): separate SQL and transactions (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7380054756" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/24524" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/24524/hovercard" href="https://github.com/infiniflow/ragflow/pull/24524">#24524</a>)</p>]]></content:encoded>
-    
-    <pubDate>2026-12-31T05:49:08.000Z</pubDate>
-  </item><item>
-    <title><![CDATA[連接器重構：分離 SQL 與交易處理 (#24524)]]></title>
-    <link>https://github.com/infiniflow/ragflow/releases/tag/dev-20261231-3</link>
-    <itunes:title><![CDATA[連接器重構：分離 SQL 與交易處理 (#24524)]]></itunes:title>
     <itunes:author><![CDATA[6ba3i]]></itunes:author>
     <itunes:summary>
       <![CDATA[<p>refactor(connector): separate SQL and transactions (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7380054756" data-permission-text="Title is private" data-url="https://github.com/infiniflow/ragflow/issues/24524" data-hovercard-type="pull_request" data-hovercard-url="/infiniflow/ragflow/pull/24524/hovercard" href="https://github.com/infiniflow/ragflow/pull/24524">#24524</a>)</p>]]>

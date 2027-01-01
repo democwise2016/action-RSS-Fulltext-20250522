@@ -30,6 +30,35 @@
     </itunes:owner>
     <itunes:image href="https://imgcdn.cna.com.tw/www/images/cna_info/cnalogo_176x117.jpg"/>
 <item>
+    <title><![CDATA[OpenAI晶片主管談垂直整合　不排除自建晶圓廠]]></title>
+    <link>https://www.cna.com.tw/news/ait/202701010032.aspx</link>
+    <itunes:title><![CDATA[OpenAI晶片主管談垂直整合　不排除自建晶圓廠]]></itunes:title>
+    <itunes:author><![CDATA[中央社 科技[RSS+]]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[<figure class="floatImg center">
+                      <picture style="--aspect-ratio:1200/733;">
+                          <source media="(max-width: 800px)" srcset="https://imgcdn.cna.com.tw/www/WebPhotos/800/20270101/1200x733_wmkn_135959770061_0.jpg 1x, https://imgcdn.cna.com.tw/www/WebPhotos/1024/20270101/1200x733_wmkn_135959770061_0.jpg 2x">
+                          <source media="(min-width: 801px)" srcset="https://imgcdn.cna.com.tw/www/WebPhotos/1024/20270101/1200x733_wmkn_135959770061_0.jpg">
+                          <img src="https://imgcdn.cna.com.tw/www/WebPhotos/800/20270101/1200x733_wmkn_135959770061_0.jpg" fetchpriority="high" alt="OpenAI企業標誌。（路透社）">
+                      </picture><figcaption class="picinfo">OpenAI企業標誌。（路透社）</figcaption></figure><p>（中央社華盛頓31日綜合外電報導）OpenAI硬體副總裁日前受訪表示，隨著人工智慧（AI）設計晶片與優化資料中心的能力提升，不排除OpenAI未來自建晶圓廠、走向徹底垂直整合的可能性。</p><p>美國新聞網站Semafor指出，未來科技巨頭可能無法只專注於單一領域，而必須同時身兼AI實驗室、晶片商與雲端服務商。</p><p>OpenAI硬體副總裁何理查（Richard Ho，音譯）近期接受Semafor專訪時表示，支撐AI熱潮的核心硬體要素，從冷卻系統、晶片網路連接到伺服器機櫃設計，「現在都能透過我們的模型獲得大幅優化」。</p><p>OpenAI計劃於2028年在俄亥俄州啟用一座資料中心，展現AI在這場顛覆科技業與社會的革命中所扮演的硬體角色。</p><p>據報這座資料中心具備8GW（Gigawatts，百萬瓩）的資訊運算容量，將搭載OpenAI的Jalapeno加速器；這款晶片是在自家AI模型協助下，以破紀錄的速度設計完成。</p><p>在市場對AI基礎設施高昂成本感到擔憂之際，OpenAI正朝首次公開募股（IPO）邁進，Jalapeno晶片對公司而言是關鍵一步。透過自行設計專用加速器進行客製化與提升效率，OpenAI得以降低推論成本並提高利潤率。</p><p>不過何理查指出，如果缺乏電力供應與高效率的網路互連，晶片也毫無用處，這個環節至關重要。</p><p>何理查表示，過去資料中心設計屬於專家的領域，許多學科因過於複雜而各自為政。如今拜AI所賜，這些藩籬正在消失。他說：「AI橫跨多個領域的專業知識，能夠在這些不同領域之間找出最佳化方案。」</p><p>目前所有AI資料中心的外觀都大同小異，主要是因為機櫃必須遵循電腦產業沿用數十年的通用標準。</p><p>但何理查表示，未來隨著AI找出更有效率的晶片配置方式，這種情況可能會改變。現今晶片主要透過銅線連接，但在新建的資料中心裡，速度更快、更節能的光學連接正逐漸受到青睞。</p><p>晶片設計也越來越圍繞著對現代AI模型至關重要的高頻寬記憶體（HBM）。何理查說，AI改變背後運算晶片的進程，目前才剛起步。</p><div class="advertiseInArticlePad newsm_ad jsADslot_infinite js_newsm_ad" id="adslot_newsm" data-width="300" data-height="250" data-dfp="cna2026_m__article_300x250_M" data-isinitview="N" data-1x1="Y"></div><div id="taboola-mid-article-text-links"></div><p>憑藉AI設計新晶片與優化資料中心的能力，其他過去在實務與財務上看似完全不可能的領域，例如興建晶圓廠，如今看來也不再那麼異想天開。</p><p>何理查表示，到了某個階段，他不排除OpenAI自建晶圓廠的可能性，「絕對不會將它排除在外。你知道的，就是做到徹底的垂直整合」。（編譯：<a class="author" href="/author/0043/">李佩珊</a>）1160101</p>]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[<figure class="floatImg center">
+                      <picture style="--aspect-ratio:1200/733;">
+                          <source media="(max-width: 800px)" srcset="https://imgcdn.cna.com.tw/www/WebPhotos/800/20270101/1200x733_wmkn_135959770061_0.jpg 1x, https://imgcdn.cna.com.tw/www/WebPhotos/1024/20270101/1200x733_wmkn_135959770061_0.jpg 2x">
+                          <source media="(min-width: 801px)" srcset="https://imgcdn.cna.com.tw/www/WebPhotos/1024/20270101/1200x733_wmkn_135959770061_0.jpg">
+                          <img src="https://imgcdn.cna.com.tw/www/WebPhotos/800/20270101/1200x733_wmkn_135959770061_0.jpg" fetchpriority="high" alt="OpenAI企業標誌。（路透社）">
+                      </picture><figcaption class="picinfo">OpenAI企業標誌。（路透社）</figcaption></figure><p>（中央社華盛頓31日綜合外電報導）OpenAI硬體副總裁日前受訪表示，隨著人工智慧（AI）設計晶片與優化資料中心的能力提升，不排除OpenAI未來自建晶圓廠、走向徹底垂直整合的可能性。</p><p>美國新聞網站Semafor指出，未來科技巨頭可能無法只專注於單一領域，而必須同時身兼AI實驗室、晶片商與雲端服務商。</p><p>OpenAI硬體副總裁何理查（Richard Ho，音譯）近期接受Semafor專訪時表示，支撐AI熱潮的核心硬體要素，從冷卻系統、晶片網路連接到伺服器機櫃設計，「現在都能透過我們的模型獲得大幅優化」。</p><p>OpenAI計劃於2028年在俄亥俄州啟用一座資料中心，展現AI在這場顛覆科技業與社會的革命中所扮演的硬體角色。</p><p>據報這座資料中心具備8GW（Gigawatts，百萬瓩）的資訊運算容量，將搭載OpenAI的Jalapeno加速器；這款晶片是在自家AI模型協助下，以破紀錄的速度設計完成。</p><p>在市場對AI基礎設施高昂成本感到擔憂之際，OpenAI正朝首次公開募股（IPO）邁進，Jalapeno晶片對公司而言是關鍵一步。透過自行設計專用加速器進行客製化與提升效率，OpenAI得以降低推論成本並提高利潤率。</p><p>不過何理查指出，如果缺乏電力供應與高效率的網路互連，晶片也毫無用處，這個環節至關重要。</p><p>何理查表示，過去資料中心設計屬於專家的領域，許多學科因過於複雜而各自為政。如今拜AI所賜，這些藩籬正在消失。他說：「AI橫跨多個領域的專業知識，能夠在這些不同領域之間找出最佳化方案。」</p><p>目前所有AI資料中心的外觀都大同小異，主要是因為機櫃必須遵循電腦產業沿用數十年的通用標準。</p><p>但何理查表示，未來隨著AI找出更有效率的晶片配置方式，這種情況可能會改變。現今晶片主要透過銅線連接，但在新建的資料中心裡，速度更快、更節能的光學連接正逐漸受到青睞。</p><p>晶片設計也越來越圍繞著對現代AI模型至關重要的高頻寬記憶體（HBM）。何理查說，AI改變背後運算晶片的進程，目前才剛起步。</p><div class="advertiseInArticlePad newsm_ad jsADslot_infinite js_newsm_ad" id="adslot_newsm" data-width="300" data-height="250" data-dfp="cna2026_m__article_300x250_M" data-isinitview="N" data-1x1="Y"></div><div id="taboola-mid-article-text-links"></div><p>憑藉AI設計新晶片與優化資料中心的能力，其他過去在實務與財務上看似完全不可能的領域，例如興建晶圓廠，如今看來也不再那麼異想天開。</p><p>何理查表示，到了某個階段，他不排除OpenAI自建晶圓廠的可能性，「絕對不會將它排除在外。你知道的，就是做到徹底的垂直整合」。（編譯：<a class="author" href="/author/0043/">李佩珊</a>）1160101</p>]]>
+    </description>
+    <content:encoded><![CDATA[<figure class="floatImg center">
+                      <picture style="--aspect-ratio:1200/733;">
+                          <source media="(max-width: 800px)" srcset="https://imgcdn.cna.com.tw/www/WebPhotos/800/20270101/1200x733_wmkn_135959770061_0.jpg 1x, https://imgcdn.cna.com.tw/www/WebPhotos/1024/20270101/1200x733_wmkn_135959770061_0.jpg 2x">
+                          <source media="(min-width: 801px)" srcset="https://imgcdn.cna.com.tw/www/WebPhotos/1024/20270101/1200x733_wmkn_135959770061_0.jpg">
+                          <img src="https://imgcdn.cna.com.tw/www/WebPhotos/800/20270101/1200x733_wmkn_135959770061_0.jpg" fetchpriority="high" alt="OpenAI企業標誌。（路透社）">
+                      </picture><figcaption class="picinfo">OpenAI企業標誌。（路透社）</figcaption></figure><p>（中央社華盛頓31日綜合外電報導）OpenAI硬體副總裁日前受訪表示，隨著人工智慧（AI）設計晶片與優化資料中心的能力提升，不排除OpenAI未來自建晶圓廠、走向徹底垂直整合的可能性。</p><p>美國新聞網站Semafor指出，未來科技巨頭可能無法只專注於單一領域，而必須同時身兼AI實驗室、晶片商與雲端服務商。</p><p>OpenAI硬體副總裁何理查（Richard Ho，音譯）近期接受Semafor專訪時表示，支撐AI熱潮的核心硬體要素，從冷卻系統、晶片網路連接到伺服器機櫃設計，「現在都能透過我們的模型獲得大幅優化」。</p><p>OpenAI計劃於2028年在俄亥俄州啟用一座資料中心，展現AI在這場顛覆科技業與社會的革命中所扮演的硬體角色。</p><p>據報這座資料中心具備8GW（Gigawatts，百萬瓩）的資訊運算容量，將搭載OpenAI的Jalapeno加速器；這款晶片是在自家AI模型協助下，以破紀錄的速度設計完成。</p><p>在市場對AI基礎設施高昂成本感到擔憂之際，OpenAI正朝首次公開募股（IPO）邁進，Jalapeno晶片對公司而言是關鍵一步。透過自行設計專用加速器進行客製化與提升效率，OpenAI得以降低推論成本並提高利潤率。</p><p>不過何理查指出，如果缺乏電力供應與高效率的網路互連，晶片也毫無用處，這個環節至關重要。</p><p>何理查表示，過去資料中心設計屬於專家的領域，許多學科因過於複雜而各自為政。如今拜AI所賜，這些藩籬正在消失。他說：「AI橫跨多個領域的專業知識，能夠在這些不同領域之間找出最佳化方案。」</p><p>目前所有AI資料中心的外觀都大同小異，主要是因為機櫃必須遵循電腦產業沿用數十年的通用標準。</p><p>但何理查表示，未來隨著AI找出更有效率的晶片配置方式，這種情況可能會改變。現今晶片主要透過銅線連接，但在新建的資料中心裡，速度更快、更節能的光學連接正逐漸受到青睞。</p><p>晶片設計也越來越圍繞著對現代AI模型至關重要的高頻寬記憶體（HBM）。何理查說，AI改變背後運算晶片的進程，目前才剛起步。</p><div class="advertiseInArticlePad newsm_ad jsADslot_infinite js_newsm_ad" id="adslot_newsm" data-width="300" data-height="250" data-dfp="cna2026_m__article_300x250_M" data-isinitview="N" data-1x1="Y"></div><div id="taboola-mid-article-text-links"></div><p>憑藉AI設計新晶片與優化資料中心的能力，其他過去在實務與財務上看似完全不可能的領域，例如興建晶圓廠，如今看來也不再那麼異想天開。</p><p>何理查表示，到了某個階段，他不排除OpenAI自建晶圓廠的可能性，「絕對不會將它排除在外。你知道的，就是做到徹底的垂直整合」。（編譯：<a class="author" href="/author/0043/">李佩珊</a>）1160101</p>]]></content:encoded>
+    
+    <pubDate>Fri, 01 Jan 2027 09:00:22 +0800</pubDate>
+  </item><item>
     <title><![CDATA[馬斯克淡化SpaceX疑用Anthropic模型訓練Grok]]></title>
     <link>https://www.cna.com.tw/news/ait/202612310272.aspx</link>
     <itunes:title><![CDATA[馬斯克淡化SpaceX疑用Anthropic模型訓練Grok]]></itunes:title>
@@ -445,34 +474,5 @@
     <content:encoded><![CDATA[<p>（中央社華盛頓27日綜合外電報導）美國國家航空暨太空總署（NASA）表示，國際太空站（ISS）兩名太空人繼平安夜出艙漫步後，今天上午再度展開太空漫步，以更換故障的冷卻泵。</p><p>法新社報導，NASA太空人梅農（Anil Menon）與加拿大太空總署（Canadian Space Agency）太空人庫特里克（Joshua Kutryk）曾於24日出艙，歷時超過6小時，但未能完成維修。</p><p>美東時間今天上午7時30分（格林威治時間12時30分）前不久，兩人再度離開這座繞行地球的太空實驗室，執行維修任務。</p><p>NASA曾表示，由於外部冷卻迴路21日意外停止運作，可能需要進行多次出艙作業。</p><p>國際太空站還有另一套冷卻系統，正持續正常運作。但NASA表示，為了安全起見，兩套系統都必須全面正常運作。</p><p>根據NASA的說法，兩人今天將繼續設法拆下故障的冷卻泵，並在「時間允許的情況下」安裝新裝置。</p><div class="advertiseInArticlePad newsm_ad jsADslot_infinite js_newsm_ad" id="adslot_newsm" data-width="300" data-height="250" data-dfp="cna2026_m__article_300x250_M" data-isinitview="N" data-1x1="Y"></div><div id="taboola-mid-article-text-links"></div><p>如有必要，有可能安排第3次太空漫步。</p><p>今天這次艙外活動，是人類為了建造、升級或維修這座軌道實驗室所進行的第288次太空漫步。（編譯：<a class="author" href="/author/0079/">楊昭彥</a>）1151227</p>]]></content:encoded>
     
     <pubDate>Sun, 27 Dec 2026 22:14:01 +0800</pubDate>
-  </item><item>
-    <title><![CDATA[倉頡輸入法發明人朱邦復辭世　享壽89歲]]></title>
-    <link>https://www.cna.com.tw/news/ait/202612260140.aspx</link>
-    <itunes:title><![CDATA[倉頡輸入法發明人朱邦復辭世　享壽89歲]]></itunes:title>
-    <itunes:author><![CDATA[中央社 科技[RSS+]]]></itunes:author>
-    <itunes:summary>
-      <![CDATA[<figure class="floatImg center">
-                      <picture style="--aspect-ratio:2000/1500;">
-                          <source media="(max-width: 800px)" srcset="https://imgcdn.cna.com.tw/www/WebPhotos/800/20261226/2000x1500_wmky_404459444836_0.jpg 1x, https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261226/2000x1500_wmky_404459444836_0.jpg 2x">
-                          <source media="(min-width: 801px)" srcset="https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261226/2000x1500_wmky_404459444836_0.jpg">
-                          <img src="https://imgcdn.cna.com.tw/www/WebPhotos/800/20261226/2000x1500_wmky_404459444836_0.jpg" fetchpriority="high" alt="有「中文電腦之父」美譽、倉頡輸入法發明人朱邦復25日凌晨辭世，享壽89歲。（中央社檔案照片）">
-                      </picture><figcaption class="picinfo">有「中文電腦之父」美譽、倉頡輸入法發明人朱邦復25日凌晨辭世，享壽89歲。（中央社檔案照片）</figcaption></figure><p>（中央社記者<a class="author" href="/author/0044/">林克倫</a>台北26日電）有「中文電腦之父」美譽、倉頡輸入法發明人朱邦復25日凌晨辭世，享壽89歲。朱邦復於1976年發明「形意檢字法」，後定名「倉頡輸入法」，並於1982年登報放棄專利權，讓業界免費採用，惠及使用繁體中文字的數代港澳台人。</p><p>朱邦復工作室25日清晨透過留言板發文，指「朱老師於12月25日凌晨3時55分安詳辭世。」對於死因及後續治喪安排，工作室並未進一步說明；但從留言板的留言可知，朱邦復已因病臥床多年。</p><p>朱邦復1937年10月12日於湖北省出生，1950年跟隨父母親到台灣，畢業於台灣省立農學院農藝系（中興大學前身），退伍後曾短暫從事教職，之後赴巴西學習音樂並專攻理論作曲。</p><p>朱邦復1973年回台後，開始鑽研中文字檢索，1976年底發表中文「形意檢字法」，使用52個字母作為檢索鍵，並獲時任三軍大學校長的蔣緯國將軍命名為「倉頡輸入法」，意為上古時代倉頡造字精神。</p><div class="advertiseInArticlePad newsm_ad jsADslot_infinite js_newsm_ad" id="adslot_newsm" data-width="300" data-height="250" data-dfp="cna2026_m__article_300x250_M" data-isinitview="N" data-1x1="Y"></div><div id="taboola-mid-article-text-links"></div><p>為了讓中文電腦更加普及，朱邦復1982年宣布放棄倉頡輸入法的專利權，全面公開供各界免費使用。此外，他也是中文終端機、漢卡的發明人，曾與宏碁合作開發「天龍中文電腦」，為中文資訊化奠定基礎。</p><p>朱邦復1999年出任香港文化傳信副主席並遷居澳門，晚年專注研究中文電子書及漢字基因等研究。（編輯：楊蘭軒）1151226</p>]]>
-    </itunes:summary>
-    <description>
-      <![CDATA[<figure class="floatImg center">
-                      <picture style="--aspect-ratio:2000/1500;">
-                          <source media="(max-width: 800px)" srcset="https://imgcdn.cna.com.tw/www/WebPhotos/800/20261226/2000x1500_wmky_404459444836_0.jpg 1x, https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261226/2000x1500_wmky_404459444836_0.jpg 2x">
-                          <source media="(min-width: 801px)" srcset="https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261226/2000x1500_wmky_404459444836_0.jpg">
-                          <img src="https://imgcdn.cna.com.tw/www/WebPhotos/800/20261226/2000x1500_wmky_404459444836_0.jpg" fetchpriority="high" alt="有「中文電腦之父」美譽、倉頡輸入法發明人朱邦復25日凌晨辭世，享壽89歲。（中央社檔案照片）">
-                      </picture><figcaption class="picinfo">有「中文電腦之父」美譽、倉頡輸入法發明人朱邦復25日凌晨辭世，享壽89歲。（中央社檔案照片）</figcaption></figure><p>（中央社記者<a class="author" href="/author/0044/">林克倫</a>台北26日電）有「中文電腦之父」美譽、倉頡輸入法發明人朱邦復25日凌晨辭世，享壽89歲。朱邦復於1976年發明「形意檢字法」，後定名「倉頡輸入法」，並於1982年登報放棄專利權，讓業界免費採用，惠及使用繁體中文字的數代港澳台人。</p><p>朱邦復工作室25日清晨透過留言板發文，指「朱老師於12月25日凌晨3時55分安詳辭世。」對於死因及後續治喪安排，工作室並未進一步說明；但從留言板的留言可知，朱邦復已因病臥床多年。</p><p>朱邦復1937年10月12日於湖北省出生，1950年跟隨父母親到台灣，畢業於台灣省立農學院農藝系（中興大學前身），退伍後曾短暫從事教職，之後赴巴西學習音樂並專攻理論作曲。</p><p>朱邦復1973年回台後，開始鑽研中文字檢索，1976年底發表中文「形意檢字法」，使用52個字母作為檢索鍵，並獲時任三軍大學校長的蔣緯國將軍命名為「倉頡輸入法」，意為上古時代倉頡造字精神。</p><div class="advertiseInArticlePad newsm_ad jsADslot_infinite js_newsm_ad" id="adslot_newsm" data-width="300" data-height="250" data-dfp="cna2026_m__article_300x250_M" data-isinitview="N" data-1x1="Y"></div><div id="taboola-mid-article-text-links"></div><p>為了讓中文電腦更加普及，朱邦復1982年宣布放棄倉頡輸入法的專利權，全面公開供各界免費使用。此外，他也是中文終端機、漢卡的發明人，曾與宏碁合作開發「天龍中文電腦」，為中文資訊化奠定基礎。</p><p>朱邦復1999年出任香港文化傳信副主席並遷居澳門，晚年專注研究中文電子書及漢字基因等研究。（編輯：楊蘭軒）1151226</p>]]>
-    </description>
-    <content:encoded><![CDATA[<figure class="floatImg center">
-                      <picture style="--aspect-ratio:2000/1500;">
-                          <source media="(max-width: 800px)" srcset="https://imgcdn.cna.com.tw/www/WebPhotos/800/20261226/2000x1500_wmky_404459444836_0.jpg 1x, https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261226/2000x1500_wmky_404459444836_0.jpg 2x">
-                          <source media="(min-width: 801px)" srcset="https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261226/2000x1500_wmky_404459444836_0.jpg">
-                          <img src="https://imgcdn.cna.com.tw/www/WebPhotos/800/20261226/2000x1500_wmky_404459444836_0.jpg" fetchpriority="high" alt="有「中文電腦之父」美譽、倉頡輸入法發明人朱邦復25日凌晨辭世，享壽89歲。（中央社檔案照片）">
-                      </picture><figcaption class="picinfo">有「中文電腦之父」美譽、倉頡輸入法發明人朱邦復25日凌晨辭世，享壽89歲。（中央社檔案照片）</figcaption></figure><p>（中央社記者<a class="author" href="/author/0044/">林克倫</a>台北26日電）有「中文電腦之父」美譽、倉頡輸入法發明人朱邦復25日凌晨辭世，享壽89歲。朱邦復於1976年發明「形意檢字法」，後定名「倉頡輸入法」，並於1982年登報放棄專利權，讓業界免費採用，惠及使用繁體中文字的數代港澳台人。</p><p>朱邦復工作室25日清晨透過留言板發文，指「朱老師於12月25日凌晨3時55分安詳辭世。」對於死因及後續治喪安排，工作室並未進一步說明；但從留言板的留言可知，朱邦復已因病臥床多年。</p><p>朱邦復1937年10月12日於湖北省出生，1950年跟隨父母親到台灣，畢業於台灣省立農學院農藝系（中興大學前身），退伍後曾短暫從事教職，之後赴巴西學習音樂並專攻理論作曲。</p><p>朱邦復1973年回台後，開始鑽研中文字檢索，1976年底發表中文「形意檢字法」，使用52個字母作為檢索鍵，並獲時任三軍大學校長的蔣緯國將軍命名為「倉頡輸入法」，意為上古時代倉頡造字精神。</p><div class="advertiseInArticlePad newsm_ad jsADslot_infinite js_newsm_ad" id="adslot_newsm" data-width="300" data-height="250" data-dfp="cna2026_m__article_300x250_M" data-isinitview="N" data-1x1="Y"></div><div id="taboola-mid-article-text-links"></div><p>為了讓中文電腦更加普及，朱邦復1982年宣布放棄倉頡輸入法的專利權，全面公開供各界免費使用。此外，他也是中文終端機、漢卡的發明人，曾與宏碁合作開發「天龍中文電腦」，為中文資訊化奠定基礎。</p><p>朱邦復1999年出任香港文化傳信副主席並遷居澳門，晚年專注研究中文電子書及漢字基因等研究。（編輯：楊蘭軒）1151226</p>]]></content:encoded>
-    
-    <pubDate>Sat, 26 Dec 2026 19:11:02 +0800</pubDate>
   </item></channel>
 </rss>
